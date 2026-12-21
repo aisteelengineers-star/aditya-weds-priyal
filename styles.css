@@ -1458,6 +1458,7 @@ body.envelope-locked {
   font-size: 9.2cqw;
   color: var(--gold);
   line-height: 1;
+  margin-top: 5px;
 }
 
 .celeb-month {
@@ -2091,13 +2092,14 @@ body.envelope-locked {
 
 .rsvp-eyebrow {
   margin-top: 0;
+  font-size: 4cqw;
 }
 
 .rsvp-heading {
   margin-top: 1.6cqw;
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: 8.2cqw;
+  font-size: 4.01cqw;
   letter-spacing: 0.06em;
   color: var(--olive);
 }
