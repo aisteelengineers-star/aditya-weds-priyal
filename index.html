@@ -1,0 +1,677 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Aditya &amp; Priyal — Wedding Invitation</title>
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fbf5e6'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='serif' font-size='28' fill='%233b3a20'%3EAP%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Devanagari:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="envelope-locked">
+
+  <!-- ROYAL EMBOSSED ENVELOPE COVER (INSPIRED BY ENVELOP.MP4) -->
+  <div class="envelope-gate" id="envelope-gate" role="dialog" aria-modal="true" aria-label="Open Wedding Invitation">
+    <div class="envelope-shell" id="envelope-shell">
+      <div class="envelope-card" id="open-envelope-btn" role="button" tabindex="0" aria-label="Tap to open Aditya and Priyal wedding invitation">
+
+        <!-- Inner silk ribbon & bow revealed as paper flaps part -->
+        <div class="env-silk-layer" aria-hidden="true">
+          <div class="env-silk-veil env-silk-veil-left"></div>
+          <div class="env-silk-veil env-silk-veil-right"></div>
+
+          <!-- Left & Right frayed ivory silk ribbon bands -->
+          <div class="env-ribbon-band env-ribbon-band-left"></div>
+          <div class="env-ribbon-band env-ribbon-band-right"></div>
+
+          <!-- Center silk bow SVG -->
+          <svg class="env-silk-bow" viewBox="0 0 260 150" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="silkLoopL" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fdfaf2" />
+                <stop offset="55%" stop-color="#efe6d3" />
+                <stop offset="100%" stop-color="#ddd0b7" />
+              </linearGradient>
+              <linearGradient id="silkLoopR" x1="1" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fdfaf2" />
+                <stop offset="55%" stop-color="#efe6d3" />
+                <stop offset="100%" stop-color="#ddd0b7" />
+              </linearGradient>
+            </defs>
+            <!-- Hanging ribbon tails -->
+            <path class="bow-tail-l" d="M124,62 C104,88 86,118 74,142 L96,136 C104,116 116,90 128,68 Z" fill="url(#silkLoopL)" stroke="#cbbba0" stroke-width="0.8" />
+            <path class="bow-tail-r" d="M136,62 C156,88 174,118 186,142 L164,136 C156,116 144,90 132,68 Z" fill="url(#silkLoopR)" stroke="#cbbba0" stroke-width="0.8" />
+            <!-- Left & Right silk loops -->
+            <path class="bow-loop-l" d="M125,58 C95,28 42,22 32,52 C24,76 74,88 122,64 Z" fill="url(#silkLoopL)" stroke="#cbbba0" stroke-width="0.9" />
+            <path d="M118,58 C92,42 62,42 48,54" stroke="#d5c6ac" stroke-width="1" stroke-opacity="0.65" />
+            <path class="bow-loop-r" d="M135,58 C165,28 218,22 228,52 C236,76 186,88 138,64 Z" fill="url(#silkLoopR)" stroke="#cbbba0" stroke-width="0.9" />
+            <path d="M142,58 C168,42 198,42 212,54" stroke="#d5c6ac" stroke-width="1" stroke-opacity="0.65" />
+            <!-- Center knot -->
+            <rect x="118" y="47" width="24" height="22" rx="8" fill="#f8f2e4" stroke="#cbbba0" stroke-width="0.9" />
+          </svg>
+        </div>
+
+        <!-- Four embossed cotton-paper envelope flaps -->
+        <div class="env-flap-wrap env-flap-wrap-left" aria-hidden="true">
+          <div class="env-flap-paper env-flap-left"></div>
+        </div>
+        <div class="env-flap-wrap env-flap-wrap-right" aria-hidden="true">
+          <div class="env-flap-paper env-flap-right"></div>
+        </div>
+        <div class="env-flap-wrap env-flap-wrap-bottom" aria-hidden="true">
+          <div class="env-flap-paper env-flap-bottom"></div>
+        </div>
+        <div class="env-flap-wrap env-flap-wrap-top" aria-hidden="true">
+          <div class="env-flap-paper env-flap-top"></div>
+
+          <!-- Organic Sage-Olive Wax Seal mounted at the tip of the top flap -->
+          <div class="wax-seal-wrap">
+            <span class="wax-pulse-ring"></span>
+            <div class="wax-seal">
+              <svg class="wax-seal-rim" viewBox="0 0 120 120" aria-hidden="true">
+                <defs>
+                  <radialGradient id="waxSage" cx="35%" cy="30%" r="72%">
+                    <stop offset="0%" stop-color="#aeb899" />
+                    <stop offset="52%" stop-color="#8b9675" />
+                    <stop offset="88%" stop-color="#6b7657" />
+                    <stop offset="100%" stop-color="#586246" />
+                  </radialGradient>
+                </defs>
+                <!-- Organic uneven melted wax rim matching envelop.mp4 -->
+                <path
+                  d="M60,5 C73,3 85,8 94,14 C105,21 113,32 115,45 C117,58 116,72 110,84 C103,97 92,107 78,112 C65,116 49,116 36,111 C22,105 12,95 8,81 C4,68 4,52 9,38 C14,25 24,14 38,9 C46,6 53,6 60,5 Z"
+                  fill="url(#waxSage)"
+                  stroke="#4d573d"
+                  stroke-width="1.2"
+                  stroke-opacity="0.45"
+                />
+                <!-- Pressed inner wax rim ridge -->
+                <circle cx="60" cy="60" r="39" fill="none" stroke="#c3ccb0" stroke-width="1.6" stroke-opacity="0.55" />
+                <circle cx="60" cy="60" r="36.5" fill="none" stroke="#566045" stroke-width="1.1" stroke-opacity="0.35" />
+              </svg>
+              <span class="wax-seal-monogram">A&amp;P</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Minimalist bottom whisper prompt -->
+        <div class="env-tap-whisper" aria-hidden="true">
+          <span class="env-whisper-names">ADITYA &amp; PRIYAL</span>
+          <span class="env-whisper-cta">Tap wax seal to open</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING MUSIC PLAYER BUTTON -->
+  <button
+    type="button"
+    class="music-toggle"
+    id="music-toggle"
+    aria-label="Play wedding music"
+    aria-pressed="false"
+    title="Toggle wedding music"
+    hidden
+  >
+    <span class="music-bars" aria-hidden="true">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </span>
+    <span class="music-label" id="music-label">Music On</span>
+  </button>
+
+  <!-- Background wedding music -->
+  <audio id="bg-music" src="Made-in-Heaven-song.mp3" loop preload="auto"></audio>
+
+  <main class="invite-stream" aria-label="Wedding Invitation">
+
+    <!-- 1. SHRI GANESH CARD -->
+    <section class="invite-card card-ganesh" data-animate="ganesh" aria-label="Shri Ganesh Invocation">
+      <img
+        src="assets/card1-bg.png"
+        alt="Shri Ganesh seated on a pink lotus beneath floral arches, hanging bells, and palace domes"
+        class="card-bg-art anim-ganesh-bg"
+      />
+      <div class="ganesh-aura" aria-hidden="true"></div>
+      <div class="ganesh-arch-shimmer" aria-hidden="true"></div>
+      <div class="ganesh-motes" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="ganesh-invocation">
+        <img
+          src="assets/ganesh-ji.png"
+          alt="Shri Ganesh Ji motif"
+          class="ganesh-logo"
+        />
+        <p class="om-title" data-om>ॐ श्री गणेशाय नमः</p>
+        <p class="shloka-lines" id="shloka-container" aria-label="Vakratunda Mahakaya Shloka">
+          <span class="shloka-line">
+            <span class="shloka-word">वक्रतुण्ड</span>
+            <span class="shloka-word">महाकाय</span>
+            <span class="shloka-word">सूर्यकोटि</span>
+            <span class="shloka-word">समप्रभ।</span>
+          </span>
+          <span class="shloka-line">
+            <span class="shloka-word">निर्विघ्नं</span>
+            <span class="shloka-word">कुरु</span>
+            <span class="shloka-word">मे</span>
+            <span class="shloka-word">देव</span>
+            <span class="shloka-word">सर्वकार्येषु</span>
+            <span class="shloka-word">सर्वदा॥</span>
+          </span>
+        </p>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M3.5 6.5 8 11l4.5-4.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. SCRATCH CARD WITH COUNTDOWN -->
+    <section class="invite-card card-scratch" data-animate="florals" aria-label="Wedding Date Scratch Card and Countdown">
+      <img src="assets/floral-top-left.png" alt="" class="art-corner art-top-left anim-drop-tl" aria-hidden="true" />
+      <img src="assets/floral-bottom-right.png" alt="" class="art-corner art-bottom-right anim-rise-br" aria-hidden="true" />
+
+      <div class="scratch-stage anim-fade-up">
+        <div class="scratch-card-frame">
+          <div class="scratch-monogram-wrap">
+            <img src="assets/monogram-ap.svg" alt="A and P Monogram" class="monogram-img" />
+          </div>
+
+          <p class="eyebrow-gold scratch-eyebrow">WEDDING INVITATION</p>
+          <h2 class="couple-names scratch-couple-names">
+            <span class="name-line">ADITYA</span>
+            <span class="amp-small">AND</span>
+            <span class="name-line">PRIYAL</span>
+          </h2>
+
+          <!-- Interactive Gold Foil Scratch Box -->
+          <div class="scratch-box" id="scratch-box">
+            <div class="scratch-revealed-layer" id="scratch-revealed-layer">
+              <p class="scratch-save-label">SAVE THE DATE</p>
+              <button
+                type="button"
+                class="date-pill"
+                id="date-calendar-trigger"
+                aria-expanded="false"
+                aria-controls="calendar-action-panel"
+                title="Tap to add to Google Calendar"
+              >
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                  <rect x="3" y="4.5" width="14" height="12" rx="1.8" />
+                  <path d="M6.5 2.8v3M13.5 2.8v3M3 8.2h14M10 10.6v3.6M8.2 12.4h3.6" stroke-linecap="round" />
+                </svg>
+                <span>30th – 31st Jan 2027</span>
+              </button>
+              <p class="calendar-hint" id="calendar-hint">Tap the date to add to calendar</p>
+              <div class="calendar-action-panel" id="calendar-action-panel" hidden>
+                <a
+                  href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+of+Aditya+%26+Priyal&dates=20270130T130000/20270131T235900&ctz=Asia/Kolkata&location=Wood+Castle+Resort%2C+Near+Jim+Corbett+National+Park%2C+Dhikuli%2C+Uttarakhand+244715&details=Saturday+30th+Jan+2027%3A+Sunlit+Stories+%28Welcome+Lunch+%26+Haldi%29+1%3A00+PM+onwards%2C+Jam+%26+Jaam+%28Sangeet%2FCocktail%29+6%3A00+PM+onwards.%0ASunday+31st+Jan+2027%3A+Sweet+Beginnings+%28Wedding%29+12%3A30+PM+onwards%2C+Love+%26+Lights+%28Reception%29+6%3A00+PM+onwards."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="gcal-btn"
+                  id="add-gcal-link"
+                >
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    <rect x="3" y="4.5" width="14" height="12" rx="1.8" />
+                    <path d="M6.5 2.8v3M13.5 2.8v3M3 8.2h14M10 10.6v3.6M8.2 12.4h3.6" stroke-linecap="round" />
+                  </svg>
+                  <span>Add to Google Calendar</span>
+                </a>
+              </div>
+              <p class="scratch-venue">Wood Castle Resort, Jim Corbett</p>
+            </div>
+
+            <canvas class="scratch-canvas" id="scratch-canvas" aria-label="Scratch to reveal wedding date"></canvas>
+          </div>
+
+          <button type="button" class="scratch-hint-btn" id="scratch-reveal-fallback">
+            Scratch gold foil above · or tap here to reveal
+          </button>
+
+          <!-- Live Countdown -->
+          <div class="countdown-block" aria-label="Wedding Countdown">
+            <p class="countdown-heading">COUNTING DOWN TO FOREVER</p>
+            <div class="countdown-grid" id="wedding-countdown">
+              <div class="cd-unit">
+                <span class="cd-num" id="cd-days">--</span>
+                <span class="cd-label">Days</span>
+              </div>
+              <div class="cd-unit">
+                <span class="cd-num" id="cd-hours">--</span>
+                <span class="cd-label">Hours</span>
+              </div>
+              <div class="cd-unit">
+                <span class="cd-num" id="cd-mins">--</span>
+                <span class="cd-label">Mins</span>
+              </div>
+              <div class="cd-unit">
+                <span class="cd-num" id="cd-secs">--</span>
+                <span class="cd-label">Secs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE FAMILIES -->
+    <section class="invite-card card-families" data-animate="florals" aria-label="The Families">
+      <img src="assets/floral-vine-top-left.png" alt="" class="art-vine-top-left anim-drop-tl" aria-hidden="true" />
+      <img src="assets/floral-bottom-right.png" alt="" class="art-corner art-bottom-right anim-rise-br" aria-hidden="true" />
+      <img src="assets/floral-vine-top-right.png" alt="" class="art-vine-top-right anim-drop-tr" aria-hidden="true" />
+      <img src="assets/art-venue-bottom.png" alt="" class="art-venue-bottom anim-rise" aria-hidden="true" />
+
+      <div class="card-center-copy anim-fade-up">
+        <p class="italic-lead families-lead">
+          With the blessings of our elders &amp; families
+        </p>
+
+        <div class="family-person-block">
+          <h2 class="elder-names families-names">ADITYA</h2>
+          <p class="family-lineage">
+            Son of Mr. Sanjay &amp; Mrs. Manju Arora<br />
+            <span class="grandparents-line">(Grandson of Late Smt. Sudesh Rani &amp; Sh. Chaman Lal Arora)</span>
+          </p>
+        </div>
+
+        <span class="amp-small families-amp">AND</span>
+
+        <div class="family-person-block">
+          <h2 class="elder-names families-names">PRIYAL</h2>
+          <p class="family-lineage">
+            Daughter of Mr. Pradeep &amp; Mrs. Priti Agarwal<br />
+            <span class="grandparents-line">(Granddaughter of Smt. Beena &amp; Late Sh. Shankar Lal Agarwal)</span>
+          </p>
+        </div>
+
+        <p class="italic-sub families-invite-line">
+          Request the pleasure of your company<br />
+          to celebrate our marriage
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. THE CELEBRATIONS (HORIZONTAL SWIPE + TAP FULLSCREEN) -->
+    <section class="invite-card card-celebrations" data-animate="fade" aria-label="The Celebrations">
+      <header class="section-header-inline anim-fade-up">
+        <p class="eyebrow-gold">JOIN THE FESTIVITIES</p>
+        <h2 class="section-title">THE CELEBRATIONS</h2>
+        <p class="swipe-sub">Swipe sideways · Tap a card for dress code &amp; details</p>
+      </header>
+
+      <div class="celebrations-track" id="celebrations-track" role="region" aria-label="Wedding functions">
+        <!-- Card A: Sunlit Stories (Welcome lunch followed by Haldi) -->
+        <article class="celeb-slide" data-celeb="sunlit">
+          <button type="button" class="mini-card mini-haldi" data-open-celeb="sunlit" aria-label="Open Sunlit Stories invitation card and dress code">
+            <img src="assets/bg-sunlit-stories.jpg" alt="" class="mini-bg-art" aria-hidden="true" />
+            <div class="mini-copy mini-copy-center">
+              <h3 class="celeb-name">SUNLIT STORIES</h3>
+              <p class="celeb-desc">Welcome lunch followed by Haldi</p>
+              <p class="celeb-day">30TH</p>
+              <p class="celeb-month">JAN 2027, SATURDAY</p>
+              <p class="celeb-time">1:00 PM onwards</p>
+            </div>
+          </button>
+          <button type="button" class="colour-theme-pill" data-open-celeb="sunlit" aria-label="View Sunlit Stories dress code">
+            <span class="dots-group" aria-hidden="true">
+              <span class="theme-dot" style="background:#d61f82"></span>
+              <span class="theme-dot" style="background:yellow"></span>
+              <span class="theme-dot" style="background:#ff7518"></span>
+              <span class="theme-dot" style="background:#2a9d5c"></span>
+            </span>
+            <span class="pill-text">Dress Code · Bright Colours</span>
+          </button>
+        </article>
+
+        <!-- Card B: Jam & Jaam (Sangeet / Cocktail) -->
+        <article class="celeb-slide" data-celeb="sangeet">
+          <button type="button" class="mini-card mini-sangeet mini-card--dark" data-open-celeb="sangeet" aria-label="Open Jam and Jaam invitation card and dress code">
+            <img src="assets/bg-jam-jaam.jpg" alt="" class="mini-bg-art" aria-hidden="true" />
+            <div class="mini-copy mini-copy-center">
+              <h3 class="celeb-name">JAM &amp; JAAM</h3>
+              <p class="celeb-desc">An evening of music, dance &amp; cocktails</p>
+              <p class="celeb-day">30TH</p>
+              <p class="celeb-month">JAN 2027, SATURDAY</p>
+              <p class="celeb-time"><span class="gold-label">Sangeet / Cocktail</span><br />6:00 PM onwards</p>
+            </div>
+          </button>
+          <button type="button" class="colour-theme-pill" data-open-celeb="sangeet" aria-label="View Jam and Jaam dress code">
+            <span class="dots-group" aria-hidden="true">
+              <span class="theme-dot" style="background:#18181b"></span>
+              <span class="theme-dot dot-light" style="background:#d1d5db"></span>
+              <span class="theme-dot" style="background:#1b2a4a"></span>
+              <span class="theme-dot" style="background:#7a263a"></span>
+            </span>
+            <span class="pill-text">Dress Code · Glam &amp; Glitz</span>
+          </button>
+        </article>
+
+        <!-- Card C: Sweet Beginnings (Wedding) -->
+        <article class="celeb-slide" data-celeb="vivah">
+          <button type="button" class="mini-card mini-vivah" data-open-celeb="vivah" aria-label="Open Sweet Beginnings invitation card and dress code">
+            <img src="assets/bg-sweet-beginnings.jpg" alt="" class="mini-bg-art" aria-hidden="true" />
+            <div class="mini-copy mini-copy-center">
+              <h3 class="celeb-name">SWEET BEGINNINGS</h3>
+              <p class="celeb-desc">As we take our vows and begin forever together</p>
+              <p class="celeb-day">31ST</p>
+              <p class="celeb-month">JAN 2027, SUNDAY</p>
+              <p class="celeb-time"><span class="gold-label">Wedding</span><br />12:30 PM onwards</p>
+            </div>
+          </button>
+          <button type="button" class="colour-theme-pill" data-open-celeb="vivah" aria-label="View Sweet Beginnings dress code">
+            <span class="dots-group" aria-hidden="true">
+              <span class="theme-dot" style="background:#cbbba0"></span>
+              <span class="theme-dot dot-light" style="background:#fbf7ec"></span>
+              <span class="theme-dot" style="background:#d4af5a"></span>
+              <span class="theme-dot" style="background:#9e7724"></span>
+            </span>
+            <span class="pill-text">Dress Code · Ivory &amp; Gold</span>
+          </button>
+        </article>
+
+        <!-- Card D: Love & Lights (Reception) -->
+        <article class="celeb-slide" data-celeb="reception">
+          <button type="button" class="mini-card mini-mehndi" data-open-celeb="reception" aria-label="Open Love and Lights invitation card and dress code">
+            <img src="assets/bg-love-lights.jpg" alt="" class="mini-bg-art" aria-hidden="true" />
+            <div class="mini-copy mini-copy-center">
+              <h3 class="celeb-name">LOVE &amp; LIGHTS</h3>
+              <p class="celeb-desc">An evening of warmth, blessings &amp; celebrations</p>
+              <p class="celeb-day">31ST</p>
+              <p class="celeb-month">JAN 2027, SUNDAY</p>
+              <p class="celeb-time"><span class="gold-label">Reception</span><br />6:00 PM onwards</p>
+            </div>
+          </button>
+          <button type="button" class="colour-theme-pill" data-open-celeb="reception" aria-label="View Love and Lights dress code">
+            <span class="dots-group" aria-hidden="true">
+              <span class="theme-dot" style="background:#9e1938"></span>
+              <span class="theme-dot" style="background:#e3b5a4"></span>
+              <span class="theme-dot" style="background:#0b7a53"></span>
+              <span class="theme-dot" style="background:#112240"></span>
+              <span class="theme-dot" style="background:#3d1e54"></span>
+              <span class="theme-dot" style="background:#1a1a22"></span>
+            </span>
+            <span class="pill-text">Dress Code · Open Choice</span>
+          </button>
+        </article>
+      </div>
+
+      <div class="carousel-controls" id="celeb-controls">
+        <button type="button" class="carousel-arrow" data-dir="prev" aria-label="Previous celebration" disabled>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M10 3.5 5.5 8 10 12.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="carousel-dots" id="celeb-dots" aria-hidden="true">
+          <span class="c-dot active"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+        </div>
+        <button type="button" class="carousel-arrow" data-dir="next" aria-label="Next celebration">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 3.5 10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    
+
+    <!-- 5. A TRIP DOWN THE MEMORY LANE (HORIZONTAL SWIPE + TAP LIGHTBOX) -->
+    <section class="invite-card card-prewedding" data-animate="fade" aria-label="A trip down the memory lane gallery">
+      <header class="section-header-inline header-prewedding anim-fade-up">
+        <p class="eyebrow-gold">OUR STORY IN FRAMES &middot; 2017 – 2026</p>
+        <h2 class="section-title memory-title">A TRIP DOWN THE<br />MEMORY LANE</h2>
+      </header>
+
+      <div class="photos-track" id="photos-track" role="region" aria-label="Memory lane photos from 2026 to 2017">
+        <button type="button" class="photo-slide" data-photo-index="9" data-year="2017" aria-label="View 2017 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2017.png" alt="Aditya and Priyal memory from 2017" />
+          </span>
+          <span class="memory-year-caption">2017</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="8" data-year="2018" aria-label="View 2018 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2018.png" alt="Aditya and Priyal memory from 2018" />
+          </span>
+          <span class="memory-year-caption">2018</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="7" data-year="2019" aria-label="View 2019 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2019.png" alt="Aditya and Priyal memory from 2019" />
+          </span>
+          <span class="memory-year-caption">2019</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="6" data-year="2020" aria-label="View 2020 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2020.png" alt="Aditya and Priyal memory from 2020" />
+          </span>
+          <span class="memory-year-caption">2020</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="5" data-year="2021" aria-label="View 2021 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2021.png" alt="Aditya and Priyal memory from 2021" />
+          </span>
+          <span class="memory-year-caption">2021</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="4" data-year="2022" aria-label="View 2022 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2022.png" alt="Aditya and Priyal memory from 2022" />
+          </span>
+          <span class="memory-year-caption">2022</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="3" data-year="2023" aria-label="View 2023 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2023.png" alt="Aditya and Priyal memory from 2023" />
+          </span>
+          <span class="memory-year-caption">2023</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="2" data-year="2024" aria-label="View 2024 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2024.png" alt="Aditya and Priyal memory from 2024" />
+          </span>
+          <span class="memory-year-caption">2024</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="1" data-year="2025" aria-label="View 2025 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2025.png" alt="Aditya and Priyal memory from 2025" />
+          </span>
+          <span class="memory-year-caption">2025</span>
+        </button>
+        <button type="button" class="photo-slide" data-photo-index="0" data-year="2026" aria-label="View 2026 memory full size">
+          <span class="memory-photo-frame">
+            <img src="img/image-2026.png" alt="Aditya and Priyal memory from 2026" />
+          </span>
+          <span class="memory-year-caption">2026</span>
+        </button>
+      </div>
+
+      <div class="carousel-controls" id="photo-controls">
+        <button type="button" class="carousel-arrow" data-dir="prev" aria-label="Previous photo" disabled>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M10 3.5 5.5 8 10 12.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="carousel-dots" id="photo-dots" aria-hidden="true">
+          <span class="c-dot active"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+          <span class="c-dot"></span>
+        </div>
+        <button type="button" class="carousel-arrow" data-dir="next" aria-label="Next photo">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 3.5 10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        
+      </div>
+      <header class="section-header-inline header-prewedding anim-fade-up">
+        <p class="swipe-sub" style="font-size: 4.01cqw;">Swipe sideways · Tap a photo to view full size</p>
+      </header>
+    </section>
+
+    <section class="invite-card card-venue" data-animate="venue" aria-label="The Venue">
+      <img src="assets/floral-vine-top-right.png" alt="" class="art-vine-top-right anim-drop-tr" aria-hidden="true" />
+      <img src="assets/art-venue-bottom.png" alt="" class="art-venue-bottom anim-rise" aria-hidden="true" />
+
+      <div class="venue-copy anim-fade-up">
+        <p class="eyebrow-gold">THE VENUE</p>
+        <h2 class="venue-heading">WOOD CASTLE<br />RESORT</h2>
+        <p class="venue-address">
+          Near Jim Corbett National Park,<br />
+          Dhikuli, Uttarakhand 244715
+        </p>
+        <p class="italic-sub venue-note">
+          All celebrations will be held<br />
+          at the resort grounds
+        </p>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Wood+Castle+Resort%2C+Near+Jim+Corbett+National+Park%2C+Dhikuli%2C+Uttarakhand+244715"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="maps-btn"
+        >
+          <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <path d="M10 17.5s5.2-4.6 5.2-9a5.2 5.2 0 1 0-10.4 0c0 4.4 5.2 9 5.2 9Z" />
+            <circle cx="10" cy="8.5" r="1.9" />
+          </svg>
+          <span>Open in Google Maps</span>
+        </a>
+      </div>
+    </section>
+
+   
+    <!-- 7. SEND YOUR WISHES -->
+    <section class="invite-card card-wishes" data-animate="florals" aria-label="Send your wishes">
+      <img src="assets/floral-top-left.png" alt="" class="art-corner art-top-left anim-drop-tl" aria-hidden="true" />
+      <img src="assets/floral-bottom-right.png" alt="" class="art-corner art-bottom-right anim-rise-br" aria-hidden="true" />
+
+      <div class="wishes-copy anim-fade-up">
+        <p class="eyebrow-gold">WARM BLESSINGS</p>
+        <h2 class="section-title wishes-title">SEND YOUR WISHES</h2>
+        <p class="italic-lead wishes-lead">
+          Write a heartfelt note for Aditya &amp; Priyal<br />
+          and send it directly on WhatsApp
+        </p>
+
+        <form class="wishes-form" id="wishes-form" novalidate>
+          <div class="wish-field">
+            <label for="wish-name" class="wish-label">Your Name</label>
+            <input
+              type="text"
+              id="wish-name"
+              name="name"
+              class="wish-input"
+              placeholder="Enter your name"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="wish-field">
+            <label for="wish-message" class="wish-label">Your Message</label>
+            <textarea
+              id="wish-message"
+              name="message"
+              class="wish-input wish-textarea"
+              rows="4"
+              placeholder="Write your wishes for the couple…"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="wishes-send-btn" id="send-wish-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M20.5 11.6a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.4-4.4a8.5 8.5 0 1 1 15.6-4.5Z" stroke-linejoin="round" />
+              <path d="M9.3 8.9c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6a6.4 6.4 0 0 0 2.7 2.7l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.5.3-1.4.5-2.6.1a9.3 9.3 0 0 1-4.9-4.9c-.4-1.2-.2-2.1.1-2.6Z" stroke-linejoin="round" />
+            </svg>
+            <span>Send on WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. RSVP DETAILS & CONTACTS -->
+    <section class="invite-card card-rsvp" data-animate="florals" aria-label="RSVP Contacts">
+      <img src="assets/floral-top-right.png" alt="" class="art-corner art-top-right anim-drop-tr" aria-hidden="true" />
+      <img src="assets/floral-bottom-left.png" alt="" class="art-corner art-bottom-left anim-rise-bl" aria-hidden="true" />
+
+      <div class="rsvp-wrap anim-fade-up">
+        <p class="eyebrow-gold rsvp-eyebrow">Awaiting Eyes</p>
+        <p class="rsvp-families-names" style="margin-top: 10px; ">KANIKA ARORA</p>
+        <h2 class="rsvp-heading">RSVP</h2>
+        <p class="italic-lead rsvp-sublead">
+          Your presence &amp; blessings mean the world to us.<br />
+          We look forward to celebrating with you.
+        </p>
+
+        <div class="rsvp-contacts-footer">
+          <p class="rsvp-contact-label">RSVP Contacts</p>
+          <p class="rsvp-inline-list">
+            Sanjay Arora: <a href="tel:+919897641396">9897641396</a><br />
+            Aditya Arora: <a href="tel:+918979288997">8979288997</a><br />
+            Gaurav Khurana: <a href="tel:+17802630058">+1 (780) 263-0058</a>
+          </p>
+          <span class="rsvp-divider" aria-hidden="true"></span>
+          <p class="rsvp-families-names">
+            Arora’s &middot; Khurana’s &middot; Gaba’s &middot; Bathla’s
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. VENUE CARD -->
+    
+
+  </main>
+
+  <!-- FULLSCREEN CELEBRATION MODAL -->
+  <div class="fullscreen-modal" id="celeb-modal" hidden role="dialog" aria-modal="true" aria-label="Celebration card fullscreen view">
+    <button type="button" class="modal-close" id="celeb-modal-close" aria-label="Close fullscreen card">&times;</button>
+    <button type="button" class="modal-nav modal-prev" id="celeb-prev" aria-label="Previous celebration">&#8249;</button>
+    <div class="modal-stage" id="celeb-modal-stage"></div>
+    <button type="button" class="modal-nav modal-next" id="celeb-next" aria-label="Next celebration">&#8250;</button>
+  </div>
+
+  <!-- FULLSCREEN PHOTO LIGHTBOX -->
+  <div class="fullscreen-modal" id="photo-modal" hidden role="dialog" aria-modal="true" aria-label="Memory lane photo fullscreen view">
+    <button type="button" class="modal-close" id="photo-modal-close" aria-label="Close photo">&times;</button>
+    <button type="button" class="modal-nav modal-prev" id="photo-prev" aria-label="Previous photo">&#8249;</button>
+    <div class="photo-modal-stage">
+      <img alt="" id="photo-modal-img" />
+      <p class="photo-counter" id="photo-counter"></p>
+    </div>
+    <button type="button" class="modal-nav modal-next" id="photo-next" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <!-- VIEWPORT ROSE & LOTUS PETALS OVERLAY -->
+  <div class="petals-layer" id="petals-layer" aria-hidden="true"></div>
+
+  <!-- TOAST FEEDBACK -->
+  <div class="toast" id="invite-toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
